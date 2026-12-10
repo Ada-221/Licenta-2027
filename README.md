@@ -11,7 +11,7 @@ The main objective is to compare how the choice of sensor affects measurement qu
 
 ## Hardware
 
-- 8 pressure sensors points per foot
+- 5 pressure sensors points per foot
 - 1 six-axis IMU per foot
 - BLE-capable microcontroller
 - external ADC if required
@@ -23,13 +23,13 @@ The main objective is to compare how the choice of sensor affects measurement qu
 
 ## Documentation
 
-- [Project Description] (docs/project.md)
-- [Literature Review] (docs/literature.md)
-- [Evaluation Methodology] (docs/evaluation.md)
-- [Biweekly Plan] (docs/bi-weekly-plan.md)
+- [Project Description](docs/project.md)
+- [Literature Review](docs/literature.md)
+- [Evaluation Methodology](docs/evaluation.md)
+- [Biweekly Plan](docs/bi-weekly-plan.md)
 
 
 ## Author and Supervisor
 
-- Author: Pescaru Alexandra-Petra
-- Supervisor: Razvan Bogdan
+- Author: Alexandra-Petra PESCARU
+- Supervisor: Conf.dr.ing Razvan BOGDAN
